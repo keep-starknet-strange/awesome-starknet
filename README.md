@@ -397,6 +397,7 @@
   - [Realms World](https://github.com/BibliothecaDAO/RealmsWorld) - Realms Autonomous World.
   - [Eternum](https://github.com/BibliothecaDAO/eternum)
   - [Loot Survivor](https://github.com/BibliothecaDAO/loot-survivor) - Onchain arcade.
+- [Metacube](https://github.com/metacube-games/metacube.games) - Free-to-play open-source multiplayer 3D voxel browser MMO on Starknet (16.7M shared blocks, C++/WASM + R3F + Go + Cairo).
 - [Roll Your Own](https://github.com/cartridge-gg/rollyourown)
 - [Stark-lander](https://github.com/dojoengine/stark-lander)
 - [PixeLAW](https://github.com/pixelaw/game)
