@@ -145,6 +145,7 @@
 
 - [Audit providers](https://docs.starknet.io/documentation/tools/audit/)
 - [Nethermind Audits](https://www.nethermind.io/smart-contract-audits)
+- [Hackerbane Audits](https://hackerbane.com/languages/cairo)
 
 #### Wallet
 
