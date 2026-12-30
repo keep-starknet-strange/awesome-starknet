@@ -144,8 +144,8 @@
 #### Audits
 
 - [Audit providers](https://docs.starknet.io/documentation/tools/audit/)
+- [Hackerbane Audits](https://hackerbane.com/languages/cairo) - Security audits for Cairo smart contracts.
 - [Nethermind Audits](https://www.nethermind.io/smart-contract-audits)
-- [Hackerbane Audits](https://hackerbane.com/languages/cairo)
 
 #### Wallet
 
